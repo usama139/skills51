@@ -5,38 +5,47 @@ import { courses } from "@/data/courses";
 export default function Courses() {
   return (
     <div className={styles.wrapper} id="courses">
-<<<<<<< HEAD
+
+      {/* Section Title */}
       <h2 className={styles.sectionTitle}>
         <span className={styles.titleAll}>All</span>
         <span className={styles.titleCourses}> Courses</span>
       </h2>
-=======
-        <h2 className={styles.heading1}>All</h2><span> </span>
-      <h2 className={styles.heading}>Courses</h2>
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 
+      {/* Courses Grid */}
       <div className={styles.grid}>
         {courses.map((course) => (
-          <Link href={`/courses/${course.slug}`} className={styles.card} key={course.id}>
-<<<<<<< HEAD
-            {course.badges && course.badges.length > 0 && (
+          <Link
+            href={`/courses/${course.slug}`}
+            className={styles.card}
+            key={course.id}
+          >
+            {/* Badge */}
+            {course.badges?.length > 0 && (
               <div className={styles.badge}>{course.badges[0]}</div>
             )}
-            
+
+            {/* Thumbnail with Hover Overlay */}
             <div className={styles.cardHeader}>
-              <img src={course.thumbnail} alt={course.title} className={styles.cardImg} />
+              <img
+                src={course.thumbnail}
+                alt={course.title}
+                className={styles.cardImg}
+              />
               <div className={styles.hoverOverlay}>
                 <div className={styles.playIcon}>
                   <svg viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M8 5v14l11-7z"/>
+                    <path d="M8 5v14l11-7z" />
                   </svg>
                 </div>
               </div>
             </div>
 
+            {/* Course Content */}
             <div className={styles.cardContent}>
               <h3 className={styles.courseTitle}>{course.title}</h3>
 
+              {/* Rating */}
               <div className={styles.rating}>
                 <span className={styles.stars}>★★★★</span>
                 <span className={styles.ratingText}>
@@ -44,64 +53,47 @@ export default function Courses() {
                 </span>
               </div>
 
+              {/* Price Row */}
               <div className={styles.priceRow}>
                 <span className={styles.price}>${course.price.toFixed(2)}</span>
                 <span className={styles.instructor}>{course.instructor}</span>
               </div>
 
+              {/* Meta Info */}
               <div className={styles.meta}>
                 <span className={styles.metaItem}>
                   <svg className={styles.icon} viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                    <circle cx="12" cy="12" r="10"/>
-                    <polyline points="12 6 12 12 16 14"/>
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
                   </svg>
                   {course.length}
                 </span>
+
                 <span className={styles.metaItem}>
                   <svg className={styles.icon} viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
                   </svg>
                   {course.lessons} modules
                 </span>
+
                 <span className={styles.metaItem}>
                   <svg className={styles.icon} viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                    <circle cx="12" cy="8" r="7"/>
-                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                    <circle cx="12" cy="8" r="7" />
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
                   </svg>
                   {course.level}
                 </span>
               </div>
 
+              {/* Button */}
               <button className={styles.learnMore}>
                 Learn More
                 <svg className={styles.arrow} viewBox="0 0 24 24" fill="none" stroke="currentColor">
-                  <line x1="5" y1="12" x2="19" y2="12"/>
-                  <polyline points="12 5 19 12 12 19"/>
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
                 </svg>
               </button>
-=======
-            <img src={course.thumbnail} alt={course.title} className={styles.cardImg} />
-
-            <div className={styles.cardContent}>
-              <h3>{course.title}</h3>
-
-              <div className={styles.rating}>
-                ⭐⭐⭐⭐⭐ <span>{course.rating} ({course.ratingsCount.toLocaleString()})</span>
-              </div>
-
-              
-
-              <p className={styles.price}>${course.price.toFixed(2)}</p><span> </span>
-                <p className={styles.teacher}> 👨 {course.instructor}</p>
-              <div className={styles.features}>
-                <span>⏱ {course.length}</span>
-                <span>📘 {course.lessons} lessons</span>
-                <span>🔰 {course.level}</span>
-              </div>
-
-              <button className={styles.learnMore}>Learn More →</button>
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
             </div>
           </Link>
         ))}

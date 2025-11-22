@@ -1,7 +1,7 @@
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-<<<<<<< HEAD
+
 import { Poppins } from "next/font/google";
 
 const poppins = Poppins({
@@ -10,8 +10,6 @@ const poppins = Poppins({
   variable: "--font-poppins",
   display: "swap",
 });
-=======
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 
 export const metadata = {
   title: "My Website",
@@ -21,11 +19,11 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-<<<<<<< HEAD
+
       <body className={poppins.variable}>
 =======
-      <body>
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
+    
+
         <Navbar />
         <main>{children}</main>
         <Footer />

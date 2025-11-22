@@ -1,22 +1,14 @@
 .footer {
-<<<<<<< HEAD
   background: #000000;
   padding: 60px 80px 30px 80px;
   font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
   color: #ffffff;
-=======
-  background: var(--color-surface);
-  padding: 60px 80px 30px 80px;
-  font-family: "Poppins", sans-serif;
-  color: var(--color-text);
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
 
 .footerContainer {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-<<<<<<< HEAD
   gap: 80px;
   max-width: 1400px;
   margin: 0 auto;
@@ -24,20 +16,12 @@
 
 .left {
   width: 30%;
-=======
-  gap: 60px;
-}
-
-.left {
-  width: 35%;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
 
 .brand {
   display: flex;
   align-items: center;
   gap: 10px;
-<<<<<<< HEAD
   font-size: 22px;
   font-weight: 700;
   color: #ffffff;
@@ -53,45 +37,16 @@
   line-height: 1.7;
   font-size: 14px;
   color: #b0b0b0;
-=======
-  font-size: 24px;
-  font-weight: bold;
-}
-
-.bookIcon {
-  font-size: 28px;
-}
-
-.desc {
-  margin: 15px 0 25px;
-  line-height: 1.6;
-  font-size: 16px;
-  color: var(--color-text);
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
 
 /* NEWSLETTER */
 .newsletterBox {
-<<<<<<< HEAD
   margin-bottom: 30px;
-=======
-  background: #fff;
-  padding: 20px;
-  border-radius: 10px;
-  border: 1px solid var(--color-border);
-  margin-top: 10px;
-}
-
-.nlTitle {
-  font-size: 14px;
-  margin-bottom: 10px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
 
 .nlInput {
   display: flex;
   width: 100%;
-<<<<<<< HEAD
   background: #1a1a1a;
   border-radius: 6px;
   overflow: hidden;
@@ -125,32 +80,11 @@
 
 .nlBtn:hover {
   background: #ff9e22;
-=======
 }
 
-.nlInput input {
-  width: 100%;
-  padding: 14px;
-  border: 1px solid var(--color-border);
-  border-right: none;
-  border-radius: 6px 0 0 6px;
-  font-size: 15px;
-}
-
-.nlBtn {
-  background: #d98b16;
-  width: 55px;
-  border: none;
-  font-size: 20px;
-  color: #fff;
-  cursor: pointer;
-  border-radius: 0 6px 6px 0;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-}
-
+/* SOCIAL ICONS */
 .social {
   display: flex;
-<<<<<<< HEAD
   gap: 16px;
 }
 
@@ -164,17 +98,11 @@
 
 .social .icon:hover {
   color: #ff9e22;
-=======
-  gap: 18px;
-  margin-top: 25px;
-  font-size: 22px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
 
 /* RIGHT COLUMNS */
 .columns {
   display: flex;
-<<<<<<< HEAD
   gap: 60px;
   flex: 1;
   justify-content: flex-end;
@@ -185,20 +113,10 @@
   margin-bottom: 20px;
   color: #ffffff;
   font-weight: 600;
-=======
-  gap: 80px;
-}
-
-.col h3 {
-  font-size: 18px;
-  margin-bottom: 18px;
-  color: var(--color-heading);
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
 
 .col a {
   display: block;
-<<<<<<< HEAD
   margin-bottom: 14px;
   text-decoration: none;
   color: #f7a500;
@@ -210,29 +128,9 @@
   color: #ff9e22;
 }
 
-=======
-  margin-bottom: 12px;
-  text-decoration: none;
-  color: var(--color-text);
-  font-size: 15px;
-}
-
-.col a:hover {
-  color: #d98b16;
-}
-
-/* Divider */
-.line {
-  margin: 40px 0 20px;
-  border: none;
-  border-top: 1px solid var(--color-border);
-}
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-
-/* Bottom */
+/* BOTTOM */
 .bottom {
   display: flex;
-<<<<<<< HEAD
   justify-content: flex-end;
   align-items: center;
   padding-top: 40px;
@@ -254,25 +152,12 @@
 
 .bottomLinks a:hover {
   color: #f7a500;
-=======
-  justify-content: space-between;
-  align-items: center;
 }
 
-.bottomLinks a {
-  margin-left: 25px;
-  text-decoration: none;
-  color: var(--color-text);
-}
-.bookIcon {
-  color: #d98b16;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-}
 /* ===================================== */
-/* RESPONSIVENESS ADDED FOR ALL SCREENS  */
+/* RESPONSIVENESS */
 /* ===================================== */
 
-/* Large Tablets (max-width: 1100px) */
 @media (max-width: 1100px) {
   .footer {
     padding: 50px 50px 30px 50px;
@@ -285,7 +170,6 @@
   }
 }
 
-/* Tablets (max-width: 900px) */
 @media (max-width: 900px) {
   .footerContainer {
     flex-direction: column;
@@ -318,7 +202,6 @@
   }
 }
 
-/* Mobile (max-width: 600px) */
 @media (max-width: 600px) {
   .footer {
     padding: 40px 25px 25px 25px;
@@ -368,7 +251,6 @@
   }
 }
 
-/* Small Mobile (max-width: 400px) */
 @media (max-width: 400px) {
   .brand {
     font-size: 18px;

@@ -1,6 +1,7 @@
+/* ================= Base Styles ================= */
+
 .wrapper {
   width: 100%;
-<<<<<<< HEAD
   padding: 60px 40px;
   font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
   background: #1a1a1a;
@@ -11,7 +12,6 @@
   font-size: 48px;
   font-weight: 700;
   margin-bottom: 40px;
-  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
 }
 
 .titleAll {
@@ -20,58 +20,47 @@
 
 .titleCourses {
   color: #ffffff;
-=======
   padding: 20px 40px;
   font-family: "Inter", sans-serif;
   margin-top: 50px;
-  color: var(--color-text);
   background: var(--color-bg);
 }
 
-.heading {
+.heading,
+.heading1 {
   font-size: 46px;
   font-weight: 700;
   margin-bottom: 20px;
-  color: var(--color-heading);
   font-family: 'Times New Roman', Times, serif;
   display: inline-block;
 }
 
 .heading1 {
-  font-size: 46px;
-  font-weight: 700;
-  margin-bottom: 20px;
   color: orange;
-  font-family: 'Times New Roman', Times, serif;
-  display: inline-block;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-<<<<<<< HEAD
   gap: 24px;
 }
 
+/* ================= Card ================= */
+
 .card {
-  background: #0f0f0f;
-  border-radius: 12px;
+  background: var(--color-card);
+  border-radius: 10px;
   overflow: hidden;
-  border: 1px solid #2a2a2a;
-  transition: all 0.3s ease;
+  box-shadow: 0px 2px 6px var(--color-shadow);
+  border: 1px solid var(--color-border);
+  transition: 0.2s ease;
   text-decoration: none;
   color: inherit;
-  display: flex;
-  flex-direction: column;
-  position: relative;
 }
 
 .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
-  border-color: #f7a500;
-  border-width: 2px;
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.15);
 }
 
 .badge {
@@ -84,9 +73,9 @@
   border-radius: 20px;
   font-size: 12px;
   font-weight: 700;
-  z-index: 10;
-  text-transform: capitalize;
 }
+
+/* ================= Card Header ================= */
 
 .cardHeader {
   background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
@@ -97,34 +86,14 @@
   min-height: 220px;
   position: relative;
   overflow: hidden;
-=======
-  gap: 22px;
 }
 
-.card {
-  background: var(--color-card);
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0px 2px 6px var(--color-shadow);
-  border: 1px solid var(--color-border);
-  transition: 0.2s ease;
-  text-decoration: none;
-  color: inherit;
-  display: block;
-}
-
-.card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0px 4px 14px rgba(0,0,0,0.15);
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-}
+/* ================= Image ================= */
 
 .cardImg {
   width: 100%;
-<<<<<<< HEAD
   height: 180px;
   object-fit: contain;
-  filter: brightness(1.1);
   transition: transform 0.3s ease;
 }
 
@@ -132,19 +101,14 @@
   transform: scale(1.05);
 }
 
+/* ================= Overlay ================= */
+
 .hoverOverlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: 0;
   background: rgba(0, 0, 0, 0.6);
-  display: flex;
-  align-items: center;
-  justify-content: center;
   opacity: 0;
-  transition: opacity 0.3s ease;
-  z-index: 5;
+  transition: 0.3s ease;
 }
 
 .card:hover .hoverOverlay {
@@ -154,20 +118,13 @@
 .playIcon {
   width: 70px;
   height: 70px;
-  background: rgba(247, 165, 0, 0.2);
   border: 3px solid #f7a500;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: #f7a500;
-  transition: all 0.3s ease;
-}
-
-.playIcon svg {
-  width: 28px;
-  height: 28px;
-  margin-left: 4px;
+  transition: 0.3s ease;
 }
 
 .card:hover .playIcon {
@@ -176,11 +133,10 @@
   transform: scale(1.15);
 }
 
+/* ================= Card Content ================= */
+
 .cardContent {
   padding: 20px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
 }
 
 .courseTitle {
@@ -189,9 +145,9 @@
   color: #ffffff;
   margin-bottom: 12px;
   min-height: 50px;
-  line-height: 1.4;
-  font-family: var(--font-poppins), Arial, Helvetica, sans-serif;
 }
+
+/* ================= Rating ================= */
 
 .rating {
   display: flex;
@@ -203,21 +159,20 @@
 
 .stars {
   color: #f7a500;
-  font-size: 16px;
-  letter-spacing: 2px;
 }
 
 .ratingText {
   color: #b0b0b0;
-  font-weight: 500;
 }
+
+/* ================= Price & Instructor ================= */
 
 .priceRow {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 16px;
   padding-bottom: 16px;
+  margin-bottom: 16px;
   border-bottom: 1px solid #2a2a2a;
 }
 
@@ -228,9 +183,11 @@
 }
 
 .instructor {
-  color: #888888;
+  color: #888;
   font-size: 13px;
 }
+
+/* ================= Meta Details ================= */
 
 .meta {
   display: flex;
@@ -250,58 +207,16 @@
 .icon {
   width: 16px;
   height: 16px;
-  stroke-width: 2;
   color: #f7a500;
-=======
-  height: 160px;
-  object-fit: cover;
 }
 
-.cardContent {
-  padding: 15px;
-}
-
-.cardContent h3 {
-  font-size: 19px;
-  color: var(--color-heading);
-  margin-bottom: 8px;
-  min-height: 48px;
-  font-family: 'Times New Roman', Times, serif;
-}
-
-.rating {
-  font-size: 14px;
-  font-weight: 600;
-  color: #f5a623;
-  margin-bottom: 5px;
-}
-
-.rating span {
-  color: var(--color-text);
-}
-
-.teacher {
-  font-size: 13px;
-  color: var(--color-muted);
-  margin-bottom: 10px;
-  display: inline-block;
-}
-
-.price {
-  color: rgb(208, 135, 1);
-  font-size: 18px;
-  font-weight: 700;
-  margin-bottom: 12px;
-  display: inline-block;
-}
+/* ================= Features ================= */
 
 .features {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   font-size: 12px;
-  color: var(--color-text);
-  margin-bottom: 15px;
 }
 
 .features span {
@@ -309,12 +224,12 @@
   padding: 4px 8px;
   border-radius: 20px;
   border: 1px solid rgba(243, 215, 167, 0.7);
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
 }
+
+/* ================= Learn More Button ================= */
 
 .learnMore {
   width: 100%;
-<<<<<<< HEAD
   padding: 14px 24px;
   background: #2a2a2a;
   color: #ffffff;
@@ -323,422 +238,37 @@
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.3s ease;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  margin-top: auto;
-}
-
-.learnMore:hover {
-  background: #3a3a3a;
-  border-color: #f7a500;
-}
-
-.arrow {
-  width: 18px;
-  height: 18px;
-  stroke-width: 2;
-  transition: transform 0.3s ease;
-}
-
-.learnMore:hover .arrow {
-  transform: translateX(4px);
-=======
-  padding: 15px 50px;
-  background: #212121;
-  color: white;
-  border: none;
-  border-radius: 25px;
-  font-size: 15px;
-  cursor: pointer;
-  font-weight: 700;
-  transition: 0.2s ease;
+  transition: 0.3s ease;
 }
 
 .learnMore:hover {
   background: #000;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
+  border-color: #f7a500;
 }
 
-/* ============== Responsive ============== */
+/* ================= Responsive ================= */
 
-<<<<<<< HEAD
-/* Large Tablet 1200px */
+/* 1200px */
 @media (max-width: 1200px) {
-  .grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-  }
-
-  .wrapper {
-    padding: 50px 30px;
-  }
+  .grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-=======
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-/* Tablet 992px */
+/* 992px */
 @media (max-width: 992px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-<<<<<<< HEAD
-    gap: 18px;
-  }
-
-  .wrapper {
-    padding: 45px 25px;
-  }
-
-  .sectionTitle {
-    font-size: 42px;
-  }
-
-  .cardHeader {
-    min-height: 200px;
-    padding: 35px 25px;
-  }
-
-  .cardImg {
-    height: 160px;
-  }
-
-  .courseTitle {
-    font-size: 17px;
-    min-height: 45px;
-  }
-
-  .price {
-    font-size: 19px;
-  }
+  .grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* Tablet Small 768px */
-@media (max-width: 768px) {
-  .wrapper {
-    padding: 40px 20px;
-  }
-
-  .sectionTitle {
-    font-size: 38px;
-  }
-
-  .grid {
-    gap: 16px;
-  }
-
-  .cardHeader {
-    min-height: 180px;
-    padding: 30px 20px;
-  }
-
-  .cardImg {
-    height: 140px;
-  }
-
-  .cardContent {
-    padding: 18px;
-  }
-
-  .courseTitle {
-    font-size: 16px;
-  }
-
-  .rating {
-    font-size: 13px;
-  }
-
-  .stars {
-    font-size: 15px;
-  }
-
-  .price {
-    font-size: 18px;
-  }
-
-  .instructor {
-    font-size: 12px;
-  }
-
-  .metaItem {
-    font-size: 12px;
-  }
-
-  .icon {
-    width: 14px;
-    height: 14px;
-=======
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-  }
-}
-
-/* Mobile 600px */
+/* 600px */
 @media (max-width: 600px) {
-  .grid {
-    grid-template-columns: 1fr;
-<<<<<<< HEAD
-    gap: 20px;
-  }
-
-  .wrapper {
-    padding: 35px 16px;
-  }
-
-  .sectionTitle {
-    font-size: 34px;
-    text-align: center;
-    margin-bottom: 30px;
-  }
-
-  .cardHeader {
-    min-height: 170px;
-    padding: 25px 20px;
-  }
-
-  .cardImg {
-    height: 130px;
-  }
-
-  .cardContent {
-    padding: 16px;
-  }
-
-  .courseTitle {
-    font-size: 16px;
-    min-height: auto;
-  }
-
-  .rating {
-    margin-bottom: 10px;
-  }
-
-  .priceRow {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-    margin-bottom: 14px;
-    padding-bottom: 14px;
-  }
-
-  .price {
-    font-size: 19px;
-  }
-
-  .instructor {
-    font-size: 12px;
-  }
-
-  .meta {
-    gap: 8px;
-  }
-
-  .metaItem {
-    font-size: 12px;
-  }
-
-  .learnMore {
-    padding: 12px 20px;
-    font-size: 13px;
-  }
-
-  .badge {
-    font-size: 11px;
-    padding: 5px 12px;
-    top: 10px;
-    left: 10px;
-  }
-
-  .hoverOverlay {
-    background: rgba(0, 0, 0, 0.7);
-  }
-
-  .playIcon {
-    width: 60px;
-    height: 60px;
-  }
-
-  .playIcon svg {
-    width: 24px;
-    height: 24px;
-=======
-  }
-
-  .wrapper {
-    padding: 20px;
-    margin-top: 20px;
-  }
-
-  .heading,
-  .heading1 {
-    font-size: 34px;
-    text-align: center;
-    width: 100%;
-  }
-
-  .cardImg {
-    height: 140px;
-  }
-
-  .cardContent {
-    padding: 12px;
-  }
-
-  .cardContent h3 {
-    font-size: 17px;
-    min-height: auto;
-  }
-
-  .features {
-    font-size: 11px;
-    gap: 6px;
-  }
-
-  .learnMore {
-    padding: 12px 35px;
-    font-size: 14px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-  }
+  .grid { grid-template-columns: 1fr; }
 }
 
-/* Extra Small Phones 480px */
+/* 480px */
 @media (max-width: 480px) {
-<<<<<<< HEAD
-  .wrapper {
-    padding: 30px 12px;
-  }
-
-  .sectionTitle {
-    font-size: 30px;
-    margin-bottom: 25px;
-  }
-
-  .card {
-    border-radius: 10px;
-  }
-
-  .cardHeader {
-    min-height: 150px;
-    padding: 20px 15px;
-  }
-
-  .cardImg {
-    height: 110px;
-  }
-
-  .cardContent {
-    padding: 14px;
-  }
-
-  .courseTitle {
-    font-size: 15px;
-  }
-
-  .rating {
-    font-size: 12px;
-  }
-
-  .stars {
-    font-size: 14px;
-  }
-
-  .price {
-    font-size: 17px;
-  }
-
-  .instructor {
-    font-size: 11px;
-  }
-
-  .metaItem {
-    font-size: 11px;
-  }
-
-  .icon {
-    width: 13px;
-    height: 13px;
-  }
-
-  .learnMore {
-    padding: 11px 18px;
-    font-size: 12px;
-  }
-
-  .arrow {
-    width: 16px;
-    height: 16px;
-  }
-
-  .badge {
-    font-size: 10px;
-    padding: 4px 10px;
-  }
-
-  .playIcon {
-    width: 55px;
-    height: 55px;
-    border-width: 2px;
-  }
-
-  .playIcon svg {
-    width: 22px;
-    height: 22px;
-  }
+  .sectionTitle { font-size: 30px; }
 }
 
-/* Ultra Small Phones 380px */
+/* 380px */
 @media (max-width: 380px) {
-  .sectionTitle {
-    font-size: 26px;
-  }
-
-  .cardHeader {
-    min-height: 140px;
-  }
-
-  .cardImg {
-    height: 100px;
-  }
-
-  .courseTitle {
-    font-size: 14px;
-=======
-
-  .heading,
-  .heading1 {
-    font-size: 28px;
-    line-height: 32px;
-  }
-
-  .card {
-    border-radius: 8px;
-  }
-
-  .cardImg {
-    height: 120px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-  }
-
-  .price {
-    font-size: 16px;
-  }
-
-<<<<<<< HEAD
-  .metaItem {
-=======
-  .features span {
-    padding: 3px 6px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-    font-size: 10px;
-  }
-
-  .learnMore {
-<<<<<<< HEAD
-    font-size: 11px;
-    padding: 10px 16px;
-=======
-    font-size: 13px;
-    padding: 12px 25px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
-  }
+  .sectionTitle { font-size: 26px; }
 }

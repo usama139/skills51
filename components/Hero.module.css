@@ -7,7 +7,6 @@
   --bottom-width: 100%;
 }
 
-
 .heroSection {
   display: flex;
   justify-content: space-between;
@@ -16,7 +15,6 @@
   background: var(--color-hero-bg);
   font-family: "Times New Roman", Times, serif;
 }
-
 
 .left {
   width: 55%;
@@ -75,6 +73,7 @@
   font-weight: 600;
   font-family: Poppins, sans-serif;
   cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
 }
 
 .getStarted {
@@ -90,22 +89,19 @@
 
 .getStarted:hover,
 .browse:hover {
-  transform: scale(1.05); 
-  transition: transform 0.3s ease, background-color 0.3s ease;
+  transform: scale(1.05);
 }
 
-
 .getStarted:hover {
-  background-color: #f4a300;  
-  color: var(--color-bg);  
+  background-color: #f4a300;
+  color: var(--color-bg);
 }
 
 .browse:hover {
-  background-color: #f4a300;  
-  border-color: var(--color-heading); 
-  color: var(--color-bg); 
+  background-color: #f4a300;
+  border-color: var(--color-heading);
+  color: var(--color-bg);
 }
-
 
 .right {
   width: 55%;
@@ -114,150 +110,26 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  
 }
-
 
 @media (prefers-color-scheme: dark) {
   .right {
-    box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15); 
+    box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15);
   }
 
   .fadeLeft {
-    background: linear-gradient(to right, var(--color-hero-overlay) 0%, rgba(147, 147, 147, 1) 60%); 
+    background: linear-gradient(to right, var(--color-hero-overlay) 0%, rgba(147,147,147,1) 60%);
   }
   .fadeRight {
-    background: linear-gradient(to left, var(--color-hero-overlay) 0%, rgba(0,0,0,0) 60%); 
+    background: linear-gradient(to left, var(--color-hero-overlay) 0%, rgba(0,0,0,0) 60%);
   }
   .fadeTop {
     background: linear-gradient(to bottom, var(--color-hero-overlay) 0%, rgba(0,0,0,0) 60%);
   }
   .fadeBottom {
-    background: linear-gradient(to top, var(--color-hero-overlay) 0%, rgba(0,0,0,0) 100%); 
+    background: linear-gradient(to top, var(--color-hero-overlay) 0%, rgba(0,0,0,0) 100%);
   }
 }
-
-
-@media (max-width: 992px) {
-  .right {
-    margin-top: 40px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-  }
-}
-
-
-@media (max-width: 768px) {
-  .right {
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-  }
-}
-
-
-.fadeLeft,
-.fadeRight,
-.fadeTop,
-.fadeBottom {
-  position: absolute;
-  pointer-events: none;
-  z-index: 10;
-}
-
-.fadeLeft {
-  left: 0;
-  top: 0;
-  height: 100%;
-  width: 400px;
-  background: linear-gradient(to right, var(--color-hero-overlay) 0%, rgba(255,255,255,0) 60%);
-}
-.fadeRight {
-  right: 0;
-  top: 0;
-  height: 100%;
-  width: 400px;
-  background: linear-gradient(to left, var(--color-hero-overlay) 0%, rgba(255,255,255,0) 60%);
-}
-.fadeTop {
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 300px;
-  background: linear-gradient(to bottom, var(--color-hero-overlay) 0%, rgba(255,255,255,0) 60%);
-}
-.fadeBottom {
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 300px;
-  background: linear-gradient(to top, var(--color-hero-overlay) 0%, rgba(255,255,255,0) 100%);
-}
-
-
-.columnsWrapper {
-  display: flex;
-  gap: var(--col-gap);
-  height: 500px;
-  align-items: flex-start;
-  padding: 20px 40px;
-  box-sizing: border-box;
-}
-
-.col {
-  width: var(--card-w);
-  flex: 0 0 auto;
-  cursor: pointer;
-  transition: 0.3s ease;
-}
-
-.col:hover {
-  transform: scale(1.04);
-}
-
-.col1 {
-  margin-top: 0px;
-}
-.col2 {
-  margin-top: 60px;
-}
-.col3 {
-  margin-top: -40px;
-}
-.col4 {
-  margin-top: 20px;
-}
-
-.colInner {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  animation: scrollUp var(--duration, 20s) linear infinite;
-}
-
-.col1 .colInner { --duration: 20s; }
-.col2 .colInner { --duration: 26s; }
-.col3 .colInner { --duration: 22s; }
-.col4 .colInner { --duration: 24s; }
-
-.card {
-  position: relative;
-  width: var(--card-w);
-  height: var(--card-h);
-  background: var(--color-card);
-  border-radius: 14px;
-  overflow: hidden;
-  filter: drop-shadow(0 8px 25px rgba(0,0,0,0.15));
-  clip-path: polygon(
-    calc((100% - var(--top-width)) / 2) 0%,
-    calc((100% + var(--top-width)) / 2) 0%,
-    calc((100% + var(--bottom-width)) / 2) 100%,
-    calc((100% - var(--bottom-width)) / 2) 100%
-  );
-}
-
-@keyframes scrollUp {
-  0% { transform: translateY(0%); }
-  100% { transform: translateY(-50%); }
-}
-
 
 @media (max-width: 992px) {
   .getStarted,
@@ -265,17 +137,15 @@
     padding: 6px 28px;
     font-size: 17px;
   }
+
   .heroSection {
     flex-direction: column;
-<<<<<<< HEAD
     padding: 10px 5% 80px 5%;
-=======
-    padding-bottom: 80px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
     align-items: flex-start;
   }
 
-  .left, .right {
+  .left,
+  .right {
     width: 100%;
   }
 
@@ -287,13 +157,10 @@
     font-size: 50px;
   }
 
-<<<<<<< HEAD
   .subtitle {
     font-size: 17px;
   }
 
-=======
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
   :root {
     --card-w: 120px;
     --card-h: 140px;
@@ -316,7 +183,6 @@
 }
 
 @media (max-width: 768px) {
-<<<<<<< HEAD
   .heroSection {
     padding: 10px 4% 60px 4%;
   }
@@ -333,10 +199,6 @@
   .buttons {
     gap: 14px;
     margin-top: 30px;
-=======
-  .buttons {
-    gap: 14px;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
   }
 
   .getStarted,
@@ -344,11 +206,12 @@
     padding: 6px 22px;
     font-size: 16px;
   }
+
   .columnsWrapper {
     display: flex;
-    flex-wrap: nowrap;        
+    flex-wrap: nowrap;
     justify-content: center;
-    height: 360px;             
+    height: 360px;
     overflow: hidden;
     gap: 18px;
     padding: 0 10px;
@@ -365,18 +228,9 @@
   .col4 {
     margin-top: 0 !important;
   }
-
-  .fadeLeft,
-  .fadeRight,
-  .fadeTop,
-  .fadeBottom {
-    display: yes;
-  }
 }
 
-
 @media (max-width: 480px) {
-<<<<<<< HEAD
   .heroSection {
     padding: 10px 3% 50px 3%;
   }
@@ -393,13 +247,8 @@
   .buttons {
     flex-wrap: wrap;
     justify-content: flex-start;
-    margin-top: 25px;
     gap: 12px;
-=======
-   .buttons {
-    flex-wrap: wrap;
-    justify-content: center;
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
+    margin-top: 25px;
   }
 
   .getStarted,
@@ -407,6 +256,7 @@
     padding: 6px 18px;
     font-size: 15px;
   }
+
   .columnsWrapper {
     height: 310px;
     gap: 14px;
@@ -419,7 +269,6 @@
 }
 
 @media (max-width: 380px) {
-<<<<<<< HEAD
   .title {
     font-size: 32px;
   }
@@ -433,13 +282,11 @@
   }
 
   .getStarted,
-=======
-   .getStarted,
->>>>>>> a569954af706a074ebcfdfaa6352d5a46610895d
   .browse {
     padding: 5px 16px;
     font-size: 14px;
   }
+
   .columnsWrapper {
     height: 280px;
     gap: 12px;
